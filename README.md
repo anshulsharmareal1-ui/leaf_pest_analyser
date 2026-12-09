@@ -1,4 +1,3 @@
-# leaf_pest_analyser
 # SmartCrop — AI-Based Leaf Health Detection
 
 SmartCrop is an embedded plant-leaf classification prototype. A user selects a leaf image on a phone connected to the ESP32's Wi-Fi access point. The ESP32 hosts a small web interface, preprocesses the image to the dimensions required by the deployed Edge Impulse model, runs inference locally, and sends a digital status signal to an Arduino. The Arduino controls green and red indicator LEDs.
@@ -96,4 +95,3 @@ A recognized class must meet this threshold before an LED status is accepted. Lo
 ## License
 
 Add a license before publishing if you want others to reuse or modify this project. Also check the license of your Edge Impulse model and any training images before sharing them.
-
